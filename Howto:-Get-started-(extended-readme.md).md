@@ -26,6 +26,7 @@ and fill in the credentials
 2. make fetch         (fetches themes and plugins from archive.org)
 3. make post-install  (to get the agile-plugin working)
 4. make test-ping     (can you 'ping' the mail-server?)
+5. make test-db       (can you access the database? - relying on the .env-file) 
 
 
 
