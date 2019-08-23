@@ -44,11 +44,13 @@ The themes is set from within redmine
 
 ###  Mail and mail-address
 
-3. Choose the tab 'Email Notifications '
+3. Choose the tab 'Email Notifications ' (settings?tab=notifications) 
 4. set the 'Emission email address ' to i.e 'support@mail.dina-web.net '
 5. set for instance :  'Issue added', 'Note added', 'News added', 'Message added'
+6. check the function by pressing the link ' Send a test email' (placement: bottom-to-the-right)
+7. check your mail-account that you have received a mail (check the spam-filter)
 
-#### configuration.yml (copied in from the docker-compose.yml-file)
+### pre-requirments for the mail-func ->  configuration.yml (copied in from the docker-compose.yml-file)
 1. \# email_delivery:
 1.   delivery_method: :smtp
 1.   smtp_settings:
