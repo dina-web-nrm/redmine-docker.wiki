@@ -29,17 +29,18 @@ and fill in the credentials
 5. make test-ping     (can you 'ping' the mail-server?)
 6. make test-openssl  (can you connect to the mail-server with ssl?)
 
-## Theme
+## Redmine settings
+1. login as an admin
+2. press 'Administration', press 'Settings '
+
+### Theme
 The themes is set from within redmine
 
-1. login as an admin
-2. press 'Administration', press 'Settings'
 3. Choose the tab 'Display'
 4. choose a theme; i.e 'Flatly light redmine-0.1'
 
-## Mail and mail-address
-1. login as an admin
-2. press 'Administration', press 'Settings '
+###  Mail and mail-address
+
 3. Choose the tab 'Email Notifications '
 4. set the 'Emission email address ' to i.e 'support@mail.dina-web.net '
 5. set for instance :  'Issue added', 'Note added', 'News added', 'Message added'
