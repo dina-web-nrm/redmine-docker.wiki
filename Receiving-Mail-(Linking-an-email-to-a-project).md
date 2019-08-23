@@ -29,8 +29,9 @@ the file receive_imap.sh gives you the syntax of the command.
 ### Redmine UI
 
 1. create the project 'Myproject' 
-2. add members to the project : 'Settings' -> 'Members'-tab 
- - for instance member with email = 'redmine[@]gmail.redmine'
+2. register members to the project : 'Settings' -> 'Members'-tab 
+ - for instance a member with email = 'redmine[@]gmail.redmine'
+ - the registered members are the only ones able to send email to that project .... none other can
 3. send an email from 'redmine[@]gmail.redmine' to the registered mail: 'support[@]gmail.redmine'
  - check the 'Myproject'-project overview : -> projects/myproject
  - look under the 'Support' 
