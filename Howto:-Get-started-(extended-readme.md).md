@@ -42,7 +42,7 @@ The themes is set from within redmine
 3. Choose the tab 'Display'
 4. choose a theme; i.e 'Flatly light redmine-0.1'
 
-###  Mail and mail-address
+###  Sending mail : (Mail and mail-address)
 
 3. Choose the tab 'Email Notifications ' (settings?tab=notifications) 
 4. set the 'Emission email address ' to i.e 'support@mail.dina-web.net '
