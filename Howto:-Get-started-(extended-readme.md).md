@@ -1,0 +1,20 @@
+
+##  database credentials
+the .env-file
+
+`cp .env.template to .env `
+
+and fill in the credentials 
+
+# backup strategies
+
+## backup to 'isit' using cron
+
+`30 13 * * * cd /root/repos/redmine-docker && ./backup-to-isit.sh`
+
+## if backup to internat-archive (ia) is used, use crypt-password
+
+0. install 'ia' : https://internetarchive.readthedocs.io/en/stable/cli.html 
+1. see the script backup-to-ia.sh
+2. uses the file .passfile_backup
+
