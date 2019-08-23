@@ -3,8 +3,19 @@
 https://www.redmine.org/projects/redmine/wiki/RedmineBackupRestore
 
 ***
+## backup
+1. check the cronjob (crontab -l)
+ - 30 13 * * * cd /root/repos/redmine-docker && ./backup-to-isit.sh
 
-## Step-1 : the database dump
+
+### backup-to-isit.sh
+Backup to the backup-machine at nrm (isit need to configure)
+
+### backup-to-ia.sh
+Backup to the internet-archive ( using the cli-tool 'ia') <p>
+https://internetarchive.readthedocs.io/en/stable/cli.html
+
+## Restore Step-1 : the database dump
 migrate using mysqldump to the file -> redmine_\<YYYY-MM-DD\>.sql 
 
 1. copy sql-file from the host-system to the container (redmine_database) 
@@ -13,7 +24,7 @@ migrate using mysqldump to the file -> redmine_\<YYYY-MM-DD\>.sql
 3. #mysql -u root -p 'mydatabase' < redmine_\<YYYY-MM-DD\>.sql
 4. #exit
 
-## Step-2 : the files 
+## Restore Step-2 : the files 
 1. the files are mapped in the docker-compose.yml-file (redmine-server, volumes)
 2. `- ./redmine-files:/usr/src/redmine/files`
 3. #tar -xvf redmine-files_YYYY-MM-YY.tar
