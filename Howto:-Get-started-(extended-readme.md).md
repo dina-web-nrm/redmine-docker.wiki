@@ -16,5 +16,7 @@ and fill in the credentials
 
 0. install 'ia' : https://internetarchive.readthedocs.io/en/stable/cli.html 
 1. see the script backup-to-ia.sh
-2. uses the file .passfile_backup
+2. uses the file .passfile_backup 
+2.1 cp .passfile_backup.template .passfile_backup
+2.2 fill in the password ...
 
