@@ -48,8 +48,8 @@ The themes is set from within redmine
 4. set the 'Emission email address ' to i.e 'support@mail.dina-web.net '
 5. set for instance :  'Issue added', 'Note added', 'News added', 'Message added'
 
-#### configuration.yml
-1. # email_delivery:
+#### configuration.yml (copied in from the docker-compose.yml-file)
+1. \# email_delivery:
 1.   delivery_method: :smtp
 1.   smtp_settings:
 1.   enable_starttls_auto: true
@@ -58,7 +58,7 @@ The themes is set from within redmine
 1.   domain: mail.dina-web.net
 1.   authentication: :plain
 1.   user_name: support@mail.dina-web.net
-1.   password: <psw>
+1.   password: \<psw\>
 
 
 
