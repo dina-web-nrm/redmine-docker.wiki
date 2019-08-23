@@ -27,6 +27,13 @@ Images at archive.org
 9. Repositories
 
 ***
+# archive.org
+## plugin agile light version 1.4.2
+1. https://www.redmineup.com/
+2. https://archive.org/download/redmine_agile-1_4_2-light_201703/redmine_agile-1_4_2-light.zip
+
+
+***
 # Themes
 http://www.redminethemes.org/redmine-themes
 
