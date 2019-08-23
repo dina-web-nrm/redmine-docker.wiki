@@ -11,7 +11,7 @@ note: the cron-deamon is not started when the container is started.
 2. /etc/init.d/cron start
 3. /etc/init.d/cron status
 
-You can check the crontab by
+**You can check the crontab by**
 1. log in: docker exec -it redmine_server bash
 2. crontab -l
  - `* * * * * /bin/bash -l -c '/usr/src/redmine/mail-script/receive_imap.sh'`
