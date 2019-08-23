@@ -46,7 +46,7 @@ The themes is set from within redmine
 5. set for instance :  'Issue added', 'Note added', 'News added', 'Message added'
 
 
-
+***
 
 
 # backup strategies
