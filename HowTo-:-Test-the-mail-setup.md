@@ -1,10 +1,11 @@
 # wip
 
 # pre-req for testing:
-A. mail-docker is running ( run -> $docker network ls and check for the network called 'redminedocker_default'  ) 
-B. redmine-docker is running ( network 'redminedocker_default' ($docker network ls) ) 
-Test: pull the network-cable, log in to redmine-docker and ping 'mail.dina-web.net
-Does it work? : YES!
+
+1. mail-docker is running ( run -> $docker network ls and check for the network called 'redminedocker_default'  ) 
+2. redmine-docker is running ( network 'redminedocker_default' ($docker network ls) ) 
+3. Test: pull the network-cable, log in to redmine-docker and ping 'mail.dina-web.net
+4. Does it work? : YES!
 
 ## you have mail-docker running i prod (wrangler)
 
