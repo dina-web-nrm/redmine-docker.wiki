@@ -1,3 +1,4 @@
+# Before you start, edit some files
 
 ##  database credentials
 the .env-file
