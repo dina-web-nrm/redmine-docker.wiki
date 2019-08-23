@@ -4,7 +4,7 @@
 2. check your 'docker-compose' version ( tested with 'docker-compose version _1.22.0_, build f46880fe')
 3. check your 'make' version (tested with 'GNU Make 4.1')
 
-1. you need a proxy-server (nginx) with the certs.
+1. you need to start a 'proxy-server' (nginx) with the certs.
 
 ##  database credentials
 the .env-file
