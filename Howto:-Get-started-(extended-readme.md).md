@@ -2,7 +2,9 @@
 0. Tested on GNU/Linux -> Ubuntu 18.04.3 LTS
 1. check your 'docker' version (tested with 'Docker version _19.03.1_, build 74b1e89')
 2. check your 'docker-compose' version ( tested with 'docker-compose version _1.22.0_, build f46880fe')
-3. chekc your 'make' version (tested with 'GNU Make 4.1')
+3. check your 'make' version (tested with 'GNU Make 4.1')
+
+1. you need a proxy-server (nginx) with the certs.
 
 ##  database credentials
 the .env-file
@@ -10,6 +12,15 @@ the .env-file
 `cp .env.template to .env `
 
 and fill in the credentials 
+
+# Run the targets in the Makefile
+
+1. make up (starts the database and the redmine-server)
+2. make fetch ( fetches themes and plugins from archive.org)
+3. make post-install (to get the agile-plugin working)
+
+
+
 
 # backup strategies
 
