@@ -14,3 +14,7 @@ migrate using mysqldump to the file -> redmine_\<YYYY-MM-DD\>.sql
 4. #exit
 
 ## Step-2 : the files 
+1. the files are mapped in the docker-compose.yml-file
+2. `- ./redmine-files:/usr/src/redmine/files`
+3. #tar -xvf redmine-files_YYYY-MM-YY.tar
+
