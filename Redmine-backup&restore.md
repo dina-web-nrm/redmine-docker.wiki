@@ -7,6 +7,10 @@ https://www.redmine.org/projects/redmine/wiki/RedmineBackupRestore
 1. check the cronjob (crontab -l)
  - 30 13 * * * cd /root/repos/redmine-docker && ./backup-to-isit.sh
 
+2. the script does a backup of the database + the files =  tar and zip
+3. TODO 
+  - support-test.machine -> cronjob for ia first
+  - support-test.machine -> remove the last week zip-files
 
 ### backup-to-isit.sh
 Backup to the backup-machine at nrm (isit need to configure)
