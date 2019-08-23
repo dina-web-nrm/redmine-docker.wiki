@@ -25,8 +25,11 @@ and fill in the credentials
 1. make up            (starts the database and the redmine-server)
 2. make fetch         (fetches themes and plugins from archive.org)
 3. make post-install  (to get the agile-plugin working)
-4. make test-ping     (can you 'ping' the mail-server?)
-5. make test-db       (can you access the database? - relying on the .env-file) 
+4. make test-db       (can you access the database? - relying on the .env-file) 
+5. make test-ping     (can you 'ping' the mail-server?)
+6. make test-openssl  (can you connect to the mail-server with ssl?)
+
+
 
 
 
