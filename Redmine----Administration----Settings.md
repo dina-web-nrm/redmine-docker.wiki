@@ -29,8 +29,8 @@ Images at archive.org
 ***
 # archive.org
 ## plugin agile light version 1.4.2
-1. https://www.redmineup.com/
-2. https://archive.org/download/redmine_agile-1_4_2-light_201703/redmine_agile-1_4_2-light.zip
+1. from https://www.redmineup.com/ ( former http://redminecrm.com/ )
+2. stored at archive.org -> https://archive.org/download/redmine_agile-1_4_2-light_201703/redmine_agile-1_4_2-light.zip
 
 
 ***
