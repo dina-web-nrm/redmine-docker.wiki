@@ -21,7 +21,7 @@ the file receive_imap.sh gives you the syntax of the command.
 
 * port 993
 * mail-host is set in .env
-* mail-user is set in .env
+* mail-user is set in .env (support@gmail.redmine)
 * mail-psw is set in .env
 * project=Myproject (For testing purposes: you must create the 'Myproject' project in Redmine)
 * Tracker=Support (only issues of type 'Support' is created)
@@ -30,15 +30,13 @@ the file receive_imap.sh gives you the syntax of the command.
 
 1. create the project 'Myproject' 
 2. add members to the project : 'Settings' -> 'Members'-tab 
- - for instance member with email = redmine@redmine.org
+ - for instance member with email = 'redmine@gmail.redmine'
+3. send an email from 'redmine@gmail.redmine' to the registered mail: 'support@gmail.redmine'
+ - check the 'Myproject'-project overview : -> projects/myproject
+ - look under the 'Support' 
 
 
-
-redmine harvesting mail and creating issues:
-
-    when sending mails that becomes issue in project x , remember that the mail must be sent from an account that is a registered user in the current redmine-project (in the support.dina-web.net-system)
-    obs. the receive_imap.sh must use the port 993
-    NB if you read the incoming mail in i.e. thunderbird then redmine will not read and create an issue from that incoming email
+**NB** if you read the incoming mail in i.e. thunderbird before the 'receive_imap.sh' has read it  then redmine will not be able to read the mail and an issue will not be created ...
 
 
 **NB:** before going to production, remove the log-files
