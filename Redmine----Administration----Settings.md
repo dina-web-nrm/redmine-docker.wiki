@@ -25,3 +25,8 @@ Images at archive.org
 8. Incoming Emails
 
 9. Repositories
+
+***
+# Themes
+http://www.redminethemes.org/redmine-themes
+
