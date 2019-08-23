@@ -29,6 +29,10 @@ the file receive_imap.sh gives you the syntax of the command.
 ### Redmine UI
 
 1. create the project 'Myproject' 
+2. add members to the project : 'Settings' -> 'Members'-tab 
+ - for instance member with email = redmine@redmine.org
+
+
 
 redmine harvesting mail and creating issues:
 
