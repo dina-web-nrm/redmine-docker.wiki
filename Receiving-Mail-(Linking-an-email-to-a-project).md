@@ -16,16 +16,19 @@ note: the cron-deamon is not started when the container is started.
 1. By editing the file receive_imap.sh.
 credentials are in the file .env in the same directory
 
-## default setup in receive_imap.sh
+###  default setup in receive_imap.sh
 the file receive_imap.sh gives you the syntax of the command.
 
 * port 993
-* host is set in .env
-* username is set in .env
-* password is set in .env
+* mail-host is set in .env
+* mail-user is set in .env
+* mail-psw is set in .env
 * project=Myproject (For testing purposes: you must create the 'Myproject' project in Redmine)
 * Tracker=Support (only issues of type 'Support' is created)
 
+### Redmine UI
+
+1. create the project 'Myproject' 
 
 redmine harvesting mail and creating issues:
 
