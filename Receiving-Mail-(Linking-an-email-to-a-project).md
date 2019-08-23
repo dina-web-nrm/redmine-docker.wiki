@@ -21,7 +21,7 @@ the file receive_imap.sh gives you the syntax of the command.
 
 * port 993
 * mail-host is set in .env
-* mail-user is set in .env (support@gmail.redmine)
+* mail-user is set in .env (support[@]gmail.redmine)
 * mail-psw is set in .env
 * project=Myproject (For testing purposes: you must create the 'Myproject' project in Redmine)
 * Tracker=Support (only issues of type 'Support' is created)
@@ -30,8 +30,8 @@ the file receive_imap.sh gives you the syntax of the command.
 
 1. create the project 'Myproject' 
 2. add members to the project : 'Settings' -> 'Members'-tab 
- - for instance member with email = 'redmine@gmail.redmine'
-3. send an email from 'redmine@gmail.redmine' to the registered mail: 'support@gmail.redmine'
+ - for instance member with email = 'redmine[@]gmail.redmine'
+3. send an email from 'redmine[@]gmail.redmine' to the registered mail: 'support[@]gmail.redmine'
  - check the 'Myproject'-project overview : -> projects/myproject
  - look under the 'Support' 
 
