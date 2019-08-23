@@ -9,6 +9,7 @@ and fill in the credentials
 # backup strategies
 
 ## backup to 'isit' using cron
+cronjob is owned by 'root'
 
 `30 13 * * * cd /root/repos/redmine-docker && ./backup-to-isit.sh`
 
