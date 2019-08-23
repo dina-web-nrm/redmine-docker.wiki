@@ -12,6 +12,9 @@ Relying on a mail-server
 1. address
 2. credentials
 
+Change the settings in the configuration-file (copied in to ... )
+0. /usr/src/redmine/config/configuration.yml
+1. find the section '=== SMTP server at using TLS (GMail) and 'email_delivery'
 
 ##  database credentials
 the .env-file
