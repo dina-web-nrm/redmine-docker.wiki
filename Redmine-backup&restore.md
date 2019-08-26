@@ -37,6 +37,7 @@ pre-requisite for 'ia'
 [HowTO : configure ia](https://internetarchive.readthedocs.io/en/stable/quickstart.html#configuring)
 
 6. `~/bin/.ia configure`
+7. creates the file : ~/.config/ia.ini 
 
 ## Restore Step-1 : the database dump
 migrate using mysqldump to the file -> redmine_\<YYYY-MM-DD\>.sql 
