@@ -26,12 +26,17 @@ pre-requisite for 'ia'
 3. to quit a python-terminal -> `exit()`
 
 *** 
-[Installing ia](https://internetarchive.readthedocs.io/en/stable/cli.html)
+
+[HowTO : Install ia](https://internetarchive.readthedocs.io/en/stable/cli.html)
 1. `cd ~`
 2. `mkdir bin`
 3. `cd bin` 
 4. fetch ia -> `curl -LOs https://archive.org/download/ia-pex/ia `
 5. executable -> `chmod +x ia`
+
+[HowTO : configure ia](https://internetarchive.readthedocs.io/en/stable/quickstart.html#configuring)
+
+6. `~/bin/.ia configure`
 
 ## Restore Step-1 : the database dump
 migrate using mysqldump to the file -> redmine_\<YYYY-MM-DD\>.sql 
