@@ -7,7 +7,7 @@ https://www.redmine.org/projects/redmine/wiki/RedmineBackupRestore
 1. check the cronjob (crontab -l)
  - 30 13 * * * cd /root/repos/redmine-docker && ./backup-to-isit.sh
 
-2. the script does a backup of the database + the files =  tar and zip
+2. The scripts tales a backup of the database + the files =>   tar and zip
 3. TODO 
   - support-test.machine -> cronjob for ia first
   - support-test.machine -> remove the last week zip-files
@@ -17,7 +17,13 @@ Backup to the backup-machine at nrm (isit need to configure)
 
 ### backup-to-ia.sh
 Backup to the internet-archive ( using the cli-tool 'ia') <p>
-https://internetarchive.readthedocs.io/en/stable/cli.html
+
+[Installing ia](https://internetarchive.readthedocs.io/en/stable/cli.html)
+1. `cd ~`
+2. `mkdir bin`
+3. `cd bin` 
+4. fetch ia -> `curl -LOs https://archive.org/download/ia-pex/ia `
+5. executable -> `chmod +x ia` 
 
 ## Restore Step-1 : the database dump
 migrate using mysqldump to the file -> redmine_\<YYYY-MM-DD\>.sql 
