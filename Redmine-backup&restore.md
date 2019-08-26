@@ -41,6 +41,9 @@ pre-requisite for 'ia'
 7. creates the file : ~/.ia 
 8. test the 'ia'-program.
  - `touch mytestfile-3.txt && ./ia upload 3a.20190826 mytestfile-3.txt --metadata="mediatype:texts" --retries 2`
+   - 3a.20190826:
+   - uploading mytestfile-3.txt 
+9. Login to [archive.org] (https://archive.org) and check if your file is 
 
 ## Restore Step-1 : the database dump
 migrate using mysqldump to the file -> redmine_\<YYYY-MM-DD\>.sql 
