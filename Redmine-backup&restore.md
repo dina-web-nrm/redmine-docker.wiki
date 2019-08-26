@@ -22,7 +22,7 @@ Backup to the internet-archive ( using the cli-tool 'ia') <p>
 *** 
 pre-requisite for 'ia'
 1. install python -> `sudo apt install python` 
-2. `python --version`  (here version : Python 2.7.15+)
+2. `python --version`  (this version : Python 2.7.15+)
 3. to quit a python-terminal -> `exit()`
 
 *** 
@@ -33,11 +33,12 @@ pre-requisite for 'ia'
 3. `cd bin` 
 4. fetch ia -> `curl -LOs https://archive.org/download/ia-pex/ia `
 5. executable -> `chmod +x ia`
+6. `~/bin/.ia -version` (this version : 1.8.5)
 
 [HowTO : configure ia](https://internetarchive.readthedocs.io/en/stable/quickstart.html#configuring)
 
-6. `~/bin/.ia configure`
-7. creates the file : ~/.config/ia.ini 
+6. `~/bin/.ia configure` (Nedd to have an account at archive.org, enter your archive.org credentials) 
+7. creates the file : ~/.ia 
 
 ## Restore Step-1 : the database dump
 migrate using mysqldump to the file -> redmine_\<YYYY-MM-DD\>.sql 
