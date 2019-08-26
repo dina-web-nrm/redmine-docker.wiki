@@ -50,7 +50,7 @@ NB: the script backup-to-ia.sh uses gpg2 to encrypt the file before uploading to
 1. install gpg2 > `sudo apt-get install gnupg2 -y`
 
 **IA and the cronjob:**
-1. `30 13 * * * cd /root/repos/redmine-docker/scripts && ./backup-to-ia.sh `
+1. `20 16 * * * cd /home/dina/repos/redmine-docker/scripts && ./backup-to-ia.sh`
 
 
 
