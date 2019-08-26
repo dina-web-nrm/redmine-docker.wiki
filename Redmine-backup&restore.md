@@ -18,12 +18,19 @@ Backup to the backup-machine at nrm (isit need to configure)
 ### backup-to-ia.sh
 Backup to the internet-archive ( using the cli-tool 'ia') <p>
 
+
+*** 
+pre-requisite for 'ia'
+1. install python -> `sudo apt install python` 
+2. to quit a python-terminal -> `exit()`
+
+*** 
 [Installing ia](https://internetarchive.readthedocs.io/en/stable/cli.html)
 1. `cd ~`
 2. `mkdir bin`
 3. `cd bin` 
 4. fetch ia -> `curl -LOs https://archive.org/download/ia-pex/ia `
-5. executable -> `chmod +x ia` 
+5. executable -> `chmod +x ia`
 
 ## Restore Step-1 : the database dump
 migrate using mysqldump to the file -> redmine_\<YYYY-MM-DD\>.sql 
