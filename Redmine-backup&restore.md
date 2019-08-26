@@ -51,6 +51,7 @@ NB: the script backup-to-ia.sh uses gpg2 to encrypt the file before uploading to
 
 **IA and the cronjob:**
 1. `20 16 * * * cd /home/dina/repos/redmine-docker/scripts && ./backup-to-ia.sh`
+2. check the log ->  grep CRON /var/log/syslog 
 
 
 
