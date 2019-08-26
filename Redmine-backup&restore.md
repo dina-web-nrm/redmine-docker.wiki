@@ -45,6 +45,10 @@ pre-requisite for 'ia'
    - uploading mytestfile-3.txt 
 9. Verify: Login to [archive.org](https://archive.org) and check if your file ha been uploaded
 
+*** 
+IA and the cronjob:
+1. `30 13 * * * cd /root/repos/redmine-docker/scripts && ./backup-to-ia.sh `
+
 ## Restore Step-1 : the database dump
 migrate using mysqldump to the file -> redmine_\<YYYY-MM-DD\>.sql 
 
