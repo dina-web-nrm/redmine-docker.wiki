@@ -37,8 +37,10 @@ pre-requisite for 'ia'
 
 [HowTO : configure ia](https://internetarchive.readthedocs.io/en/stable/quickstart.html#configuring)
 
-6. `~/bin/.ia configure` (Nedd to have an account at archive.org, enter your archive.org credentials) 
+6. `~/bin/.ia configure` (you need to have an account at archive.org,configure => archive.org credentials) 
 7. creates the file : ~/.ia 
+8. test the 'ia'-program.
+ - `touch mytestfile-3.txt && ./ia upload 3a.20190826 mytestfile-3.txt --metadata="mediatype:texts" --retries 2`
 
 ## Restore Step-1 : the database dump
 migrate using mysqldump to the file -> redmine_\<YYYY-MM-DD\>.sql 
