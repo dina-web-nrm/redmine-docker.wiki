@@ -22,7 +22,8 @@ Backup to the internet-archive ( using the cli-tool 'ia') <p>
 *** 
 pre-requisite for 'ia'
 1. install python -> `sudo apt install python` 
-2. to quit a python-terminal -> `exit()`
+2. `python --version`  (here version : Python 2.7.15+)
+3. to quit a python-terminal -> `exit()`
 
 *** 
 [Installing ia](https://internetarchive.readthedocs.io/en/stable/cli.html)
