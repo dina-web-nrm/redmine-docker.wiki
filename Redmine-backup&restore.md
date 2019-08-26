@@ -13,7 +13,7 @@ https://www.redmine.org/projects/redmine/wiki/RedmineBackupRestore
   - support-test.machine -> remove the last week zip-files
 
 ### backup-to-isit.sh
-Backup to the backup-machine at nrm (isit need to configure)
+Backup to the backup-machine at nrm (isit needs to configure this first .... )
 
 ### backup-to-ia.sh
 Backup to the internet-archive ( using the cli-tool 'ia') <p>
@@ -43,7 +43,7 @@ pre-requisite for 'ia'
  - `touch mytestfile-3.txt && ./ia upload 3a.20190826 mytestfile-3.txt --metadata="mediatype:texts" --retries 2`
    - 3a.20190826:
    - uploading mytestfile-3.txt 
-9. Login to [archive.org] (https://archive.org) and check if your file is 
+9. Verify: Login to [archive.org] (https://archive.org) and check if your file ha been uploaded
 
 ## Restore Step-1 : the database dump
 migrate using mysqldump to the file -> redmine_\<YYYY-MM-DD\>.sql 
