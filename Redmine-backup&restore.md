@@ -13,7 +13,9 @@ https://www.redmine.org/projects/redmine/wiki/RedmineBackupRestore
   - support-test.machine -> remove the last week zip-files
 
 ### backup-to-isit.sh
-Backup to the backup-machine at nrm (isit needs to configure this first .... )
+Backup to the biobackup-machine at nrm <p>
+result  on the biobackup should be something like this <p>
+`-rw-r--r-- 1 ingierli ingierli 21706855 Jun 24 13:31 backup_2020-06-24.tar.gz `
 
 ### backup-to-ia.sh
 Backup to the internet-archive (using the cli-tool 'ia') <p>
